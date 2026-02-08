@@ -20,7 +20,7 @@ const Card = ({ title, onDelete, onEdit, id }: CardProps & { id: string }) => {
       ref={setNodeRef}
       style={style}
       className="
-        bg-blue-50 rounded-md p-2 
+        bg-blue-50 rounded-md p-2  text-gray-800
         flex justify-between items-center
         hover:bg-blue-50 hover:shadow-md
         transition
@@ -33,7 +33,7 @@ const Card = ({ title, onDelete, onEdit, id }: CardProps & { id: string }) => {
         <span
           {...attributes}
           {...listeners}
-          className="cursor-grab active:cursor-grabbing text-gray-600"
+          className="cursor-grab active:cursor-grabbing text-gray-800 mr-2"
           title="Drag"
         >
           ☰
@@ -57,10 +57,10 @@ const Card = ({ title, onDelete, onEdit, id }: CardProps & { id: string }) => {
       </div>
 
       {/* ACTION BUTTONS */}
-      <div className="flex gap-2 border-l pl-2">
+      <div className="flex gap-2 border-l-2 border-l-orange-500 pl-2">
         <button
           onClick={() => setIsEditing(true)}
-          className="text-gray-400 hover:text-blue-500 bg-green-300"
+          className="text-gray-400 hover:text-blue-500 bg-green-400"
           title="Edit"
         >
           ✏️
@@ -68,7 +68,7 @@ const Card = ({ title, onDelete, onEdit, id }: CardProps & { id: string }) => {
 
         <button
           onClick={onDelete}
-          className="text-gray-400 hover:text-red-500"
+          className="text-gray-400 hover:text-red-500 bg-red-400"
           title="Delete"
         >
           🗑️
